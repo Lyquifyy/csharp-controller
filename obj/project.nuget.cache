@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "4UIv2A6+CS0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Zander Erwin\\Documents\\Projects\\c-sharp\\MyApi\\MyApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Zander Erwin\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.3\\microsoft.aspnetcore.openapi.9.0.3.nupkg.sha512",
+    "C:\\Users\\Zander Erwin\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
